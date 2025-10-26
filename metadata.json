@@ -1,0 +1,5 @@
+{
+  "name": "Image to Prompt Generator",
+  "description": "An intuitive web application that leverages the Gemini API to analyze an uploaded image and generate a detailed, descriptive text prompt suitable for AI image generation models.",
+  "requestFramePermissions": []
+}
